@@ -2,7 +2,7 @@
 This repository contains latest version of my resume. 
 
 ## 📄 Current Version
-- **Latest PDF**: [LuisAlvaradoLabarcaResume.pdf](https://github.com/LuisEAL0/luis-resume/blob/main/LuisAlvaradoLabarcaResume.pdf)
+- **Latest PDF**: [LuisAlvaradoLabarcaResume.pdf](https://github.com/LuisEAL0/resume/blob/main/LuisAlvaradoLabarcaResume.pdf)
 - Last updated: May 2026
 
 ## 📝 Why Do I Have This?
